@@ -1,0 +1,1 @@
+# cow-snapshot-chain
